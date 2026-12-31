@@ -8,5 +8,4 @@ gymstar-media.netlify.app
 securityscorecards.dev
 ubports-ubuntu-touch-devices.netlify.app
 ubports-ubuntu-touch.netlify.app
-www.dropbox.com
 www.thevapingforum.com
