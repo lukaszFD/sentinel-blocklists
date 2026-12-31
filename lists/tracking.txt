@@ -2,11 +2,18 @@
 # Description: Tracking domains classified by AI and approved by a human.
 # Homepage: https://github.com/lukaszFD/sentinel-blocklists
 # Format: one domain per line, exact match
-# Entries: 7
+# Entries: 14
+analytics.selmo.io
 app-measurement.com
+cdn-tracking-prod.b-cdn.net
+fastly-metric-api.newrelic.com
 hz16gb0.beacondb.net
+metric-api.newrelic.com.cdn.cloudflare.net
 region1.analytics.google.com
 region1.app-measurement.com
+stats.linkhouse.co
+system360.inistrack.net
 tracker-lb.ecdp.app
+tracking.yumpu.com
 www-alv.google-analytics.com
 www.google-analytics.com
